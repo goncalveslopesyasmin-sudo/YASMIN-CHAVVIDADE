@@ -1,1 +1,43 @@
-# YASMIN-CHAVVIDADE
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>✅​ BLOG yasmin 
+    </title>
+    <style>
+        header{
+            background-color:rgb(41, 41, 239);
+            color: rgb(255, 0, 162);
+            text-align: center;
+            max-whigth: 800px;
+            margin: 0 auto;
+            text-align: center;
+            max-width: 800px;
+            margin: auto;
+            border: 5px solid #f30808;
+            padding: 16px;
+        }
+
+        main{
+            background-color: aquamarine;
+            color: rgb(0, 255, 4);
+            max-width: 800px;
+            margin: auto;
+        }
+    </style>
+</head>
+<body>
+    <header>
+    <h1>MEU BLOG TECH</h1>
+    <p>Vou compartilhar conhecimentos sobre tecnologia e programação</p>
+
+    <main>
+    <h2>O meu primeiro post</h2>
+    <p>Boas-vindas ao meu novo blog!
+        Aqui vou compartilhar dicas de programação e curiosidades da área
+         de tecnologia.</p>.
+    </main>
+    </header>
+</body>
+</html>
